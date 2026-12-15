@@ -1,0 +1,136 @@
+:root {
+  --hintergrund: #ffffff;
+  --text: #1a1a1a;
+  --gedaempft: #4a4a4a;
+  --akzent: #0b5394;
+  --akzent-text: #ffffff;
+  --bot: #eef3f8;
+  --nutzer: #e3f1e6;
+  --warnung: #8a1c1c;
+  --warnung-hg: #fbeaea;
+  --rand: #c8d0d8;
+  --fokus: #b35900;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --hintergrund: #121417;
+    --text: #f0f0f0;
+    --gedaempft: #c4c4c4;
+    --akzent: #7db7f0;
+    --akzent-text: #0b1a2a;
+    --bot: #1f2a36;
+    --nutzer: #1f3326;
+    --warnung: #ffb4b4;
+    --warnung-hg: #3a1d1d;
+    --rand: #3c4650;
+    --fokus: #ffb366;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  background: var(--hintergrund);
+  color: var(--text);
+}
+
+.kopf, main {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+h1 { font-size: 1.5rem; margin: 1rem 0 0.25rem; }
+h2 { font-size: 1.2rem; }
+
+.prototyp { color: var(--gedaempft); margin: 0 0 0.75rem; font-size: 0.95rem; }
+
+.nur-vorlesen {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+button, input { font: inherit; }
+
+button {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--akzent);
+  background: var(--akzent);
+  color: var(--akzent-text);
+  cursor: pointer;
+}
+
+:focus-visible { outline: 3px solid var(--fokus); outline-offset: 2px; }
+
+.reiter { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+.reiter-knopf[aria-pressed="false"] { background: transparent; color: var(--akzent); }
+
+.modus { color: var(--gedaempft); font-size: 0.9rem; margin: 0 0 0.5rem; }
+
+.verlauf {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.nachricht {
+  max-width: 90%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.nachricht.bot { background: var(--bot); align-self: flex-start; }
+.nachricht.nutzer { background: var(--nutzer); align-self: flex-end; }
+.nachricht.warnung { background: var(--warnung-hg); color: var(--warnung); align-self: flex-start; }
+
+.verweis { display: block; margin-top: 0.5rem; font-size: 0.95rem; }
+.verweis a { color: var(--akzent); overflow-wrap: anywhere; }
+
+.auswahl { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+
+.themen-schnell { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.themen-schnell button, .auswahl button {
+  background: transparent;
+  color: var(--akzent);
+}
+
+.formular label { font-weight: 600; display: block; margin-bottom: 0.25rem; }
+
+.eingabe-zeile { display: flex; gap: 0.5rem; }
+
+.eingabe-zeile input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--rand);
+  border-radius: 0.5rem;
+  background: var(--hintergrund);
+  color: var(--text);
+}
+
+.feld-hinweis { color: var(--gedaempft); font-size: 0.9rem; margin: 0.25rem 0; }
+.fehler { color: var(--warnung); margin: 0.25rem 0 1rem; min-height: 1.5em; }
+
+.themen-liste { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.themen-liste button { width: 100%; text-align: left; background: transparent; color: var(--akzent); }
+
+.leer { padding: 1rem; border: 1px dashed var(--rand); border-radius: 0.5rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; }
+}

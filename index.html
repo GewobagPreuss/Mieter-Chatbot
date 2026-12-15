@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mieter-Chat (Prototyp)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="kopf">
+    <h1>Mieter-Chat</h1>
+    <p class="prototyp">Prototyp mit erfundenen Beispieltexten. Bitte geben Sie keine persönlichen Daten ein.</p>
+    <nav class="reiter" aria-label="Ansicht wählen">
+      <button type="button" id="reiter-chat" class="reiter-knopf" aria-pressed="true">Chat</button>
+      <button type="button" id="reiter-themen" class="reiter-knopf" aria-pressed="false">Alle Themen</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="ansicht-chat" aria-labelledby="titel-chat">
+      <h2 id="titel-chat" class="nur-vorlesen">Chat</h2>
+      <p id="modus" class="modus" aria-live="polite"></p>
+      <ol id="verlauf" class="verlauf" aria-live="polite" aria-label="Chatverlauf"></ol>
+
+      <div class="themen-schnell" id="themen-schnell" aria-label="Häufige Themen"></div>
+
+      <form id="formular" class="formular" novalidate>
+        <label for="frage">Ihre Frage</label>
+        <div class="eingabe-zeile">
+          <input id="frage" name="frage" type="text" maxlength="300" autocomplete="off"
+                 placeholder="z. B. Darf ich einen Hund halten?" aria-describedby="frage-hinweis">
+          <button type="submit" id="senden">Senden</button>
+        </div>
+        <p id="frage-hinweis" class="feld-hinweis">Höchstens 300 Zeichen. Eingaben werden nicht gespeichert.</p>
+        <p id="fehler" class="fehler" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="ansicht-themen" aria-labelledby="titel-themen" hidden>
+      <h2 id="titel-themen">Alle Themen</h2>
+      <p id="themen-leer" class="leer" hidden>Derzeit sind keine Themen hinterlegt. Bitte schreiben Sie uns über die Mieterapp oder per E-Mail.</p>
+      <ul id="themen-liste" class="themen-liste"></ul>
+    </section>
+  </main>
+</body>
+</html>

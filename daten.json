@@ -1,0 +1,82 @@
+{
+  "hinweis": "Alle Einträge sind erfundene Beispieltexte für den Prototyp und keine geprüften Auskünfte.",
+  "standardhinweis": {
+    "antwort": "Dazu habe ich leider keine passende Antwort. Bitte schreiben Sie uns Ihr Anliegen über die Mieterapp oder per E-Mail an service@example.org. Bitte nutzen Sie für ein Anliegen nur einen dieser Wege, dann können wir es schneller bearbeiten.",
+    "verweisart": "Kontakt",
+    "verweisziel": "Mieterapp oder service@example.org"
+  },
+  "eintraege": [
+    {
+      "id": "tierhaltung",
+      "thema": "Haustier halten",
+      "stichworte": ["Hund", "Katze", "Haustier", "Tier", "Tierhaltung"],
+      "antwort": "Für die Haltung eines Hundes oder einer Katze brauchen Sie vorher eine Zustimmung. Bitte füllen Sie dafür das Formular „Tierhaltung“ aus und senden Sie es einmal über die Mieterapp. Kleintiere wie Fische oder Hamster brauchen keine Zustimmung.",
+      "verweisart": "Formular",
+      "verweisziel": "https://www.example.org/formulare/tierhaltung",
+      "status": "Freigegeben"
+    },
+    {
+      "id": "schluessel",
+      "thema": "Schlüssel verloren",
+      "stichworte": ["Schlüssel", "verloren", "Ersatzschlüssel", "ausgesperrt", "Schließanlage"],
+      "antwort": "Wenn Sie einen Schlüssel verloren haben, wenden Sie sich bitte an Ihre Hauswartin oder Ihren Hauswart. Für einen Ersatzschlüssel nutzen Sie das Formular „Schlüsselbestellung“. Bitte schicken Sie das Formular nur über einen Weg.",
+      "verweisart": "Formular",
+      "verweisziel": "https://www.example.org/formulare/schluessel",
+      "status": "Freigegeben"
+    },
+    {
+      "id": "kuendigung",
+      "thema": "Kündigung der Wohnung",
+      "stichworte": ["Kündigung", "kündigen", "ausziehen", "Auszug", "Kündigungsfrist"],
+      "antwort": "Eine Kündigung der Wohnung muss schriftlich erfolgen und von allen Mietparteien eigenhändig unterschrieben sein. Eine E-Mail oder ein Anruf reicht dafür nicht. Eine Vorlage finden Sie auf unserer Webseite.",
+      "verweisart": "Webseite",
+      "verweisziel": "https://www.example.org/mieterservice/kuendigung",
+      "status": "Freigegeben"
+    },
+    {
+      "id": "ruhezeiten",
+      "thema": "Ruhezeiten",
+      "stichworte": ["Ruhe", "Ruhezeit", "Ruhezeiten", "Lärm", "laut", "Mittagsruhe", "Nachtruhe"],
+      "antwort": "Damit alle im Haus gut zusammenleben, gelten Ruhezeiten. Die genauen Zeiten stehen in der Hausordnung, die in Ihrem Hausflur aushängt und auf unserer Webseite zu finden ist. In den Ruhezeiten sollen laute Tätigkeiten wie Bohren, Hämmern, Staubsaugen oder laute Musik unterbleiben. Fühlen Sie sich durch Lärm gestört, sprechen Sie Ihre Nachbarinnen und Nachbarn am besten zuerst freundlich an. Oft ist ihnen gar nicht bewusst, dass sie stören. Hilft das nicht, schreiben Sie uns bitte über die Mieterapp und beschreiben Sie, wann und wie oft es zu laut ist.",
+      "verweisart": "Hausordnung",
+      "verweisziel": "https://www.example.org/mieterservice/hausordnung",
+      "status": "Freigegeben"
+    },
+    {
+      "id": "reparatur",
+      "thema": "Reparatur melden",
+      "stichworte": ["Reparatur", "kaputt", "defekt", "Schaden", "Heizung", "tropft", "Mangel"],
+      "antwort": "Schäden in Ihrer Wohnung melden Sie am schnellsten über die Mieterapp im Bereich „Schaden melden“. Beschreiben Sie dort, was kaputt ist, und fügen Sie nach Möglichkeit ein Foto an. Bitte melden Sie denselben Schaden nur einmal.",
+      "verweisart": "Mieterapp",
+      "verweisziel": "Mieterapp, Bereich „Schaden melden“",
+      "status": "Freigegeben"
+    },
+    {
+      "id": "mieterapp",
+      "thema": "Mieterapp nutzen",
+      "stichworte": ["App", "Mieterapp", "registrieren", "Anmeldung", "einloggen"],
+      "antwort": "Die Mieterapp finden Sie kostenlos im App Store und bei Google Play. Für die Registrierung brauchen Sie den Code aus Ihrem Begrüßungsschreiben. Eine Anleitung finden Sie auf unserer Webseite.",
+      "verweisart": "Webseite",
+      "verweisziel": "https://www.example.org/mieterservice/mieterapp",
+      "status": "Freigegeben"
+    },
+    {
+      "id": "untermiete",
+      "thema": "Untervermietung",
+      "stichworte": ["Untermiete", "untervermieten", "Untermieter"],
+      "antwort": "",
+      "verweisart": "Formular",
+      "verweisziel": "https://www.example.org/formulare/untermiete",
+      "status": "Freigegeben"
+    },
+    {
+      "id": "mietbescheinigung",
+      "thema": "Mietbescheinigung",
+      "stichworte": ["Bescheinigung", "Mietbescheinigung", "Nachweis", "Wohnungsgeberbestätigung"],
+      "antwort": "Eine Mietbescheinigung können Sie über die Mieterapp anfordern.",
+      "verweisart": "Mieterapp",
+      "verweisziel": "Mieterapp, Bereich „Dokumente“",
+      "status": "Entwurf"
+    }
+  ]
+}
